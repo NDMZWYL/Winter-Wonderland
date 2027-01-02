@@ -18,10 +18,10 @@
 
 | | |
 |---|---|
-| ![极光夜雪原](docs/images/world_aurora_night.jpg) 极光夜雪原：圣诞道具与流式地形 | ![滚雪球](docs/images/roll_ball.jpg) `R` 滚雪球，越滚越大 |
-| ![堆雪人](docs/images/snowman_decorated.jpg) 三层雪人 + 装饰完成 | ![白天](docs/images/day_sky.jpg) 晴朗蓝天白云 + 满世界圣诞道具 |
-| ![木屋门](docs/images/portal_door.jpg) 木屋门开启，走进门洞穿越 | ![空白世界](docs/images/blank_world.jpg) 空白世界：1 m 网格白台 |
-| ![建造模式](docs/images/build_mode.jpg) 建造模式：幽灵预览 + 工具栏 + 色板 | ![整屋室内](docs/images/build_interior.jpg) 整屋模板的室内（家具 / 墙板 / 门窗） |
+| 极光夜雪原：圣诞道具与流式地形 | `R` 滚雪球，越滚越大 |
+| 三层雪人 + 装饰完成 | 晴朗蓝天白云 + 满世界圣诞道具 |
+| 木屋门开启，走进门洞穿越 | 空白世界：1 m 网格白台 |
+| 建造模式：幽灵预览 + 工具栏 + 色板 | 整屋模板的室内（家具 / 墙板 / 门窗） |
 
 > 截图来自作者本机的自动验证流程（`-- --autotest` / `-- --build-shot` 等），不代表最终品质。
 
